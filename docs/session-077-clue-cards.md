@@ -16,7 +16,7 @@
 
 **Courtesy warning:** Frankquill was not killed for what he knew. He was killed because he was about to prove it.
 
-*—Compliments of Deep Snoat. The coaster is complimentary. Follow-up secrets are not.*
+*—Compliments of Deep Snout. The coaster is complimentary. Follow-up secrets are not.*
 
 ---
 

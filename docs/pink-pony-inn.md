@@ -15,7 +15,7 @@ The house welcomes travelers, performers, queer locals, shifters, adventurers, a
 ## Familiar Faces
 
 - **Clint Wetwood:** An openly gay otter-shifter guide, owner of Wetwood's Brokeback Outfitters, enthusiastic Pink Pony regular, and full-time argument against subtlety. He is not technically one of the dancers. This distinction weakens as the evening continues.
-- **Deep Snoat:** A discreet information broker associated with one of the curtained booths. Calling Snoat a gossip is like calling a crossbow a pointed suggestion. Appointments are not guaranteed, advertised, or improved by shouting.
+- **Deep Snout:** A discreet information broker associated with one of the curtained booths. Calling Snout a gossip is like calling a crossbow a pointed suggestion. Appointments are not guaranteed, advertised, or improved by shouting.
 
 ## Signature Cocktails
 

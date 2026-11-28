@@ -160,7 +160,7 @@ The party entered as competitors with Kardarsha's help. They survived the openin
 - **Ringleader Lincohn Abraham** is Leonia's current, term-limited head of government.
 - **General Wei Shen**, the Master of the Muster, oversees defense, emergency response, and security during the Trials. The former champion sumo wrestler is an old comrade of Black Chao and remains built like a government building with opinions.
 - **Kardarsha the Khajiit** is the party's local contact, cheese merchant, and walking argument against judging a wizard by his dairy products.
-- **Deep Snoat** is a discreet broker of rumors and leverage associated with the Pink Pony Inn. Calling Snoat a gossip is like calling a crossbow a pointed suggestion.
+- **Deep Snout** is a discreet broker of rumors and leverage associated with the Pink Pony Inn. Calling Snout a gossip is like calling a crossbow a pointed suggestion.
 
 ## Current Party Knowledge: The Frankquill Murder
 

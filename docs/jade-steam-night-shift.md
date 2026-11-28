@@ -6,7 +6,7 @@
 
 ## What the Hell Is Going On?
 
-After Deep Snoat's revelations and a round of questionable tattoo decisions, a bath sounded sensible. Then the tenth bell rang. The spa changed, the exit stopped being an exit, and your clothes were suddenly in another department.
+After Deep Snout's revelations and a round of questionable tattoo decisions, a bath sounded sensible. Then the tenth bell rang. The spa changed, the exit stopped being an exit, and your clothes were suddenly in another department.
 
 **What the staff have told you:** Someone arranged your overnight invitation, but the name is missing. Madam Yu-Banya says the sleeping lotus carried you safely through the change of shifts. The mortal entrance returns at dawn. Until your guest registration is sorted out, temporary employment keeps the bathhouse from classifying you as something it can put on a shelf.
 
