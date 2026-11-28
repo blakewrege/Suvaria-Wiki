@@ -2,6 +2,23 @@
 
 Player-facing documents associated with this session and the surrounding Armskirk arc.
 
+**Secrets, Tattoos, and a Very Bad Spa Day**
+
+At the **Pink Pony Inn**, the party met Deep Snoat and collected dirt on Benny Frankquill's murder and the coming debate Trial. Crooked payments, a vanished office, and several exceptionally questionable political reputations gave them plenty to investigate—or shout into a speaking horn.
+
+Then came **Ink Dragon Tattoo House**, where the party invested in magical ink and a shared Adventurer's Party Line. Nothing says fellowship like a budget family plan you cannot leave.
+
+A relaxing visit to **Jade Steam Private Onsen** seemed like a sensible finish. Instead, the party fell into an unnatural sleep, with most of their equipment—and practically all their trousers—elsewhere. The session ended at **the Summoning Sleep**.
+
+## Revisit the Session
+
+- **[The Pink Pony](https://blakewrege.github.io/Suvaria-Wiki/pink-pony-inn/):** menu, house attractions, and the setting for Snoat's information exchange.
+- **[The Snoat Sheet](https://blakewrege.github.io/Suvaria-Wiki/debate-snoat-sheet/) and [clue cards](https://blakewrege.github.io/Suvaria-Wiki/session-077-clue-cards/):** keep debate ammunition separate from the murder investigation.
+- **[Ink Dragon](https://blakewrege.github.io/Suvaria-Wiki/ink-dragon-tattoo-house/):** look up tattoo effects in the catalog; individual purchases belong on [player records](https://blakewrege.github.io/Suvaria-Wiki/player-records/).
+- **[Scene gallery](https://blakewrege.github.io/Suvaria-Wiki/session-077-scene-gallery/):** the party's Armskirk artwork, collected without crowding the printable menus.
+
+**Continue to [Session 078](https://blakewrege.github.io/Suvaria-Wiki/session-078/):** the bathhouse has a night shift. Unfortunately, it has vacancies.
+
 ## Visitor Information
 
 - [Welcome to Armskirk!](armskirk-visitor-info.md)

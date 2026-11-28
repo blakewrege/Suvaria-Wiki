@@ -20,7 +20,7 @@ These are the leads you earned at the Pink Pony—not proof that every allegatio
 
 - **Follow the food money:** Frankquill was investigating payments for food wagons, public kitchens, greenhouse supplies, and other charitable-looking programs.
 - **The vanished office:** The **Grand Bureau of Civic Contentment** approved six payments in eleven days, then disappeared. Its paperwork borrowed wartime codes. The library may remember what the government misplaced.
-- **The suspiciously perfect suspect:** **Andruw Junction** met Frankquill last; they argued. His seal authorized annex access, and his office appears on the courier paperwork. Snoat thinks the case looks too neatly arranged: someone wants you to find Junction guilty.
+- **An uncomfortable connection:** **Andruw Junction** had a tense meeting with Frankquill, and his office's name keeps appearing in the paperwork. Snoat thinks there are questions worth asking. Preferably before someone files the answers elsewhere.
 - **The courier:** **Niko Reedcap**, temporary civic courier, **Green Route**, wore a green wrist ribbon. Finding him is a lead, not a verdict.
 - **People to question:** **Miss Whiskerby** knows the calendar; **Tilda Kettle** knows the tea tray; **Mallow & Sons Import Storage** handles the suspicious supplies; **Grand Librarian Horace Folio** may trace the old codes.
 - **Still unknown:** Snoat cannot name whoever ordered the murder. “If I knew that, this booth would contain a corpse wearing my cloak.”
