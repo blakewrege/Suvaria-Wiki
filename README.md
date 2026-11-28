@@ -19,7 +19,7 @@ Do not author campaign content directly in this repository. Edit the canonical p
 - `site/` — ignored local build output.
 - `gh-pages` branch — deployed website output.
 
-Latest indexed session: **078**.
+Latest indexed session: **079**.
 
 This is the latest published session, not necessarily the next scheduled game. Upcoming-session preparation and unfinished work live in the private repository's [WIP.md](https://github.com/blakewrege/Suvaria/blob/main/WIP.md) and session indexes (GM access required). Keep task handoffs and spoilers there, not in this public repository.
 
