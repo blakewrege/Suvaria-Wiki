@@ -31,6 +31,8 @@ Pick a rival below, follow their scandal link, and save the useful attack for th
 
 ## Dirt Deep Snoat Actually Brought
 
+<a id="grand-ring-authority--wilsun-fyske"></a>
+
 ### Grand Ring Authority — Wilsun Fyske
 
 #### The Valve Shortage That Somehow Lost Three Gold
@@ -55,6 +57,8 @@ Snoat turns the ledger sideways. The accounting does not improve.
 
 **Useful attack:** Wilsun created a public emergency, sold the solution through a pressured proxy, financed every stage, and collected the city's response fees. If he cannot find the profit, perhaps the Audience should help by searching his estate.
 
+<a id="united-assembly--a-hamil"></a>
+
 ### United Assembly — A. Hamil
 
 #### A Carefully Rehearsed Spontaneous Moment
@@ -64,6 +68,8 @@ Hamil's famous “unscripted” interruptions have stage directions, scheduled a
 For presentation, Snoat produces embroidered undergarments marked **A. HAMIL**, recovered backstage after a late policy rehearsal with a lobbyist in a griffon costume. Hamil insists the garment was a visual aid, the griffon represented infrastructure, and all applause was coincidental.
 
 **Useful attack:** Ask whether Hamil wants to answer the question now or wait for the cue card instructing the Audience to believe the answer was spontaneous.
+
+<a id="veiled-concord--darkveil"></a>
 
 ### Veiled Concord — Darkveil
 
@@ -85,6 +91,8 @@ This has not prevented excellent turnout.
 The Concord argues that existence is an unfair residency requirement imposed by traditional parties. Its Dog Park platform includes better lighting for shadows, public drinking fountains that whisper tomorrow's weather, and a strict ban on acknowledging the shapes moving between the nonexistent trees.
 
 **Useful attack:** Ask Darkveil whether the Dog Park endorsed the Concord—or whether the Concord merely counted everything that growled as consent.
+
+<a id="borbs-buns--borb-bunbury"></a>
 
 ### Borb's Buns — Borb Bunbury
 
