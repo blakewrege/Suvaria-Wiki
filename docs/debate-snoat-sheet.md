@@ -1,13 +1,25 @@
 # The Snoat Sheet
 
-## A Professional's Guide to Publicly Humiliating Your Future Colleagues
+*A Professional's Guide to Publicly Humiliating Your Future Colleagues*
+
+[Quick use](#using-this-sheet) · [Your rivals](#your-ring-at-a-glance) · [Likely questions](#questions-they-are-likely-to-throw-at-you) · [Full scandals](#dirt-deep-snoat-actually-brought) · [Pocket dirt](#pocket-sized-dirt)
+
+## Using This Sheet
+
+Pick a rival below, follow their scandal link, and save the useful attack for the right moment. This is **debate ammunition**, not the Frankquill case file; keep [murder leads](https://blakewrege.github.io/Suvaria-Wiki/session-079/#what-deep-snoat-told-you) separate.
+
+**Once during the debate, your team may quote or act upon this sheet before a social roll to gain advantage—or use one verified scandal to impose disadvantage upon an opponent's response. One use total. Scandal is a spice, not a meal.**
+
+> **A professional courtesy:** “The speaking horns work both ways. Embarrass a rival and they may return the favor; a bold promise, a proud banner, or an unfortunate choice of words can become somebody else's punchline. Have an answer ready—and don't spend so long defending the joke that you forget the question.” — Deep Snoat
 
 ## Your Ring at a Glance
 
-- **Grand Ring Authority — Wilsun Fyske:** Trade, industry, and the solemn belief that every public problem deserves a privately owned solution.
-- **United Assembly — A. Hamil:** Competent, prepared, respectable, and capable of turning a sentence into a committee.
-- **Veiled Concord — Darkveil:** Secretive populists endorsed by the Glow Cloud. All hail.
-- **Borb's Buns — Borb:** Beloved food, powerful feelings, uncertain sanitation.
+| Rival | Their pitch | Your opening |
+|---|---|---|
+| **Wilsun Fyske — Grand Ring Authority** | Every public problem deserves a privately owned solution. | [Valves, shell companies, and three missing gold](#grand-ring-authority--wilsun-fyske) |
+| **A. Hamil — United Assembly** | Competent, prepared, and capable of turning a sentence into a committee. | [Scripted spontaneity and unusual lobbying](#united-assembly--a-hamil) |
+| **Darkveil — Veiled Concord** | Secretive populists endorsed by the Glow Cloud. All hail. | [The Dog Park's improbable electorate](#veiled-concord--darkveil) |
+| **Borb — Borb's Buns** | Beloved food, powerful feelings, uncertain sanitation. | [The apron that stands by itself](#borbs-buns--borb-bunbury) |
 
 ## Questions They Are Likely to Throw at You
 
@@ -16,12 +28,6 @@
 3. What will you do when guild profit and public need collide?
 4. How will you keep Armskirk, Torath, and Corvos pulling in the same direction?
 5. Which disaster in your history should the Audience pretend not to have heard about?
-
-## Across the Other Ring
-
-The Bardy Bunch sing their answers. The Wizened & Confused forget theirs. The Guild of Mild Convenience want standardized business hours. The Protagonists Ascendant all claim to be the chosen one.
-
-Watch the **Redcap Resolutes**. They are the only joke that is not laughing.
 
 ## Dirt Deep Snoat Actually Brought
 
@@ -98,6 +104,12 @@ Snoat places the apron on the table. It remains upright.
 
 **Useful attack:** Borb's sanitation is indefensible. Unfortunately, so is making the republic's beloved bun seller look sad on live scrying crystal. Deploy the apron carefully; it may create sympathy, nausea, or lunch orders.
 
+## Across the Other Ring
+
+The Bardy Bunch sing their answers. The Wizened & Confused forget theirs. The Guild of Mild Convenience want standardized business hours. The Protagonists Ascendant all claim to be the chosen one.
+
+Watch the **Redcap Resolutes**. They are the only joke that is not laughing.
+
 ## Pocket-Sized Dirt
 
 - **Wilsun** owns a portrait of himself signing the contract for the portrait. A smaller copy of the portrait appears inside it.
@@ -110,6 +122,9 @@ Snoat places the apron on the table. It remains upright.
 
 The best argument does not always win. The best moment usually does.
 
-**Once during the debate, your team may quote or act upon this sheet before a social roll to gain advantage—or use one verified scandal to impose disadvantage upon an opponent's response. One use total. Scandal is a spice, not a meal.**
+A clean comeback can be better than a long denial. Answer, land your point, and give the Audience something to remember.
 
 *Deep Snoat accepts no responsibility for elections, reprisals, thrown pastries, or facts deployed without adequate theatrical timing.*
+
+<!-- Preserve the old subtitle bookmark. -->
+<a id="a-professionals-guide-to-publicly-humiliating-your-future-colleagues"></a>
