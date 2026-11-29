@@ -90,13 +90,17 @@ A willing recipient may immediately return **one silent vision of up to six seco
 
 ## Checkout Record
 
+**Confirmed selections — November 29, 2026.**
+
 | Recipient | Selected gift | Extra consumables, if awarded |
 |---|---|---|
-| Player 1 | | |
-| Player 2 | | |
-| Player 3 | | |
-| Player 4 | | |
-| Player 5 | | |
-| Bobbin | | |
+| Krunk | **Camera Obscurely** | Not recorded |
+| Caracas | **Soot-Sprite Union Button** | Not recorded |
+| Amerilis Liadon | **Final Girl Slippers — Sensible Shoes, Terrible Decisions** | Not recorded |
+| Clint Wetwood | **Grave Mistake Bathrobe** | Not recorded |
+| Black Chao | **Lake-Stone of Someone Waiting** | Not recorded |
+| Bobbin Hode | **Skiving Snackbox — Medicinal Truancy** | Not recorded |
+
+Each gift follows its rules above. Extra consumable awards and any uses already spent still need recording.
 
 **Thank you for your service. Please tell your friends we do not offer overnight service.**
