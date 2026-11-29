@@ -29,3 +29,7 @@ Everything the party has been handed, shown, sold, or legally permitted to know 
 - [Session 077 Clue Cards](session-077-clue-cards.md)
 
 <div class="portal-note">If a document is missing, it has not been released to players yet—or someone filed it with the Armskirk municipal government.</div>
+
+## History & Culture
+
+- [Mycoterra History & Moon Gate](moon-gate-theater.md) — War of Broken Chains, Open Ring context and a printable refresher.

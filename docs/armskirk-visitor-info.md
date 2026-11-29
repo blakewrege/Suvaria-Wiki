@@ -1,7 +1,7 @@
 # Welcome to Armskirk!
 ## Pick From the Visitor Brochure Rack
 
-> **Complimentary maps! Questionably complimentary advice!** Take whatever catches your eye. Armskirk accepts no responsibility for missed trains, overconfident tour guides, regrettable haircuts requested by the customer, or anything a talking bird repeats under oath.
+> **Complimentary maps! Questionably complimentary advice!** Take whatever catches your eye. [See the booth and brochure racks below](#the-visitor-information-booth). Armskirk accepts no responsibility for missed trains, overconfident tour guides, regrettable haircuts requested by the customer, or anything a talking bird repeats under oath.
 
 ## Looking Presentable, Feeling Better
 
@@ -25,7 +25,7 @@
 | **Xiaolong Night Market Tasting Pass** | Steamed buns, mooncakes, spicy skewers, rare teas, and at least one food item the brochure refuses to translate. |
 | **Snake Blood Alley Delicacy Crawl** | Monster-part cuisine, chili oil, exotic broths, waiver forms in very small print, and a commemorative spoon for survivors. |
 | **Golden Carp Tea House Ceremony** | Clementine Pekoe serves delicate teas, mooncakes, canal views, chess tables, and the usual order of customers who insist they have never visited. The old men are definitely not information brokers. |
-| **Moon Gate Open-Air Theater** | Tonight: **The Last Lantern at Eclipse Ford**, a classic Mian wartime romance featuring seven farewells, one sunrise, Lincohn with an axe, and no refunds for crying. |
+| **[Moon Gate Open-Air Theater](https://blakewrege.github.io/Suvaria-Wiki/moon-gate-theater/)** | A brief history of Mycoterra and the War of Broken Chains, plus an evening of wartime romance, music, and civic satire in **The Last Lantern at Eclipse Ford**. Seven farewells. One sunrise. No refunds for crying. |
 | **Thousand Feather Garden Aviary** | Jewel-plumed cranes, talking parrots, moon owls, thunderpheasants, and strict warnings not to repeat anything the birds say in court. |
 | **White Crane Dojo — Visitor Lessons** | Master Shrew Fu teaches crane forms, tiger forms, flowing-river forms, and the beginner discipline of discovering how flexible you are not. Visitors may observe quietly or ache educationally. |
 | **Little Dragon Shrine — Luck for the Road** | Incense, ribbons, tiny carved dragons, and a quiet place to ask for protection, honor an ancestor, or improve the odds of a risky journey or worse business deal. |
@@ -85,3 +85,17 @@
 | **Beginner’s Crystal Cave Excursion** | Glowing crystals, echo pools, cave moss, gentle paths, and rocks that cost extra if you lick them. |
 | **Advanced Spelunking: The Probably Safe Route** | Rope descents, tight passages, underground rivers, and the phrase “sign here first.” |
 | **The Friendly Bat Conservatory** | Cave bats, fruit bats, messenger bats, educational talks, and one bat the guide insists is “just large for his age.” |
+
+## The Visitor Information Booth
+
+Browse the brochure racks before entrusting your afternoon to municipal advertising.
+
+![Armskirk visitor information rack, first selection](https://i.imgur.com/kXzPYGI.png)
+
+![Armskirk visitor information rack, second selection](https://i.imgur.com/N4z4ejf.png)
+
+![Armskirk visitor information rack, third selection](https://i.imgur.com/8HnJMP6.png)
+
+![Armskirk visitor information rack, fourth selection](https://i.imgur.com/F69AAri.png)
+
+[More scenes from Armskirk](https://blakewrege.github.io/Suvaria-Wiki/session-077-scene-gallery/).
