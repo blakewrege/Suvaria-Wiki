@@ -8,10 +8,11 @@
 | Brochure | What It Promises |
 |---|---|
 | **Cloud Mirror Salon — Adventure, Apology, or Court Appearance?** | Haircuts, hot-towel shaves, beard shaping, braids, fur brushing, feather oiling, horn polishing, and emergency repairs after helmets. Ask for Farrah Faucet. She already knows why you are here. |
+| **e.l.f. Cosmetics — Enchanted Looks & Faces** | Because seven hundred is the new thirty. Farrah Faucet’s makeup boutique beside Cloud Mirror Salon offers magical foundation, self-cleaning brushes, disguises, recovery masks, and a compact with a suspiciously high opinion of you. All bodies welcome. No seven-century warranty for humans. |
 | **Lotus Hot Springs Day Pass** | Madam Yu Zhen offers affordable public mineral baths, steam rooms, towels, scrubs, massage, laundry service, and neighborhood gossip at no additional charge. |
-| **Jade Steam Private Onsen** | Reserved mineral baths, carved screens, flowering courtyards, tea service, and staff professionally trained not to notice the next room. All guests must leave before sunset; overnight accommodations and eight-armed employees are officially unavailable. |
+| **[Jade Steam Private Onsen](https://blakewrege.github.io/Suvaria-Wiki/jade-steam-onsen/)** | Reserved mineral baths, carved screens, flowering courtyards, tea service, and staff professionally trained not to notice the next room. All guests must leave before sunset; overnight accommodations and eight-armed employees are officially unavailable. |
 | **Hundred Herbs Hall — Travel-Weary Remedies** | Affordable salves, combat tonics, monster oils, throwing powders, hangover remedies, and expert advice against drinking all of them at once. |
-| **Ink Dragon Tattoo House Consultation** | Zhen “Calamity” Jian offers protective tattoos, family crests, spirit animals, moonlit ink, and questions suspiciously better than the answers. |
+| **[Ink Dragon Tattoo House Consultation](https://blakewrege.github.io/Suvaria-Wiki/ink-dragon-tattoo-house/)** | Zhen “Calamity” Jian offers protective tattoos, family crests, spirit animals, moonlit ink, and questions suspiciously better than the answers. |
 | **Silver Needle Tailors — Repairs While You Wait** | Travel-cloak relining, formal fittings, festival clothes, armor-friendly alterations, and new sleeves after the old ones met heroism. |
 | **Saint Dacius Civic Hospital Charity Evening** | Healers, donors, speeches, light refreshments, and opportunities to look generous in public while supporting one of Leonia’s finest hospitals. |
 | **Dr. Molar’s Miracle Mandibles Demonstration** | A live dental-strength exhibition promising teeth “strong enough to chew iron, soft enough for soup.” Dentists have requested we stop printing that sentence. |
@@ -37,7 +38,7 @@
 | Brochure | What It Promises |
 |---|---|
 | **Borb’s Buns — Hot Steam, Full Hearts** | Borb and Marda Bunbury serve bao, dumplings, meat pies, sweets, and a line full of dockhands, rail workers, market aunties, and customers who brought their own chairs. Order loudly if certain, bravely if not, and do not ask Borb for ketchup. |
-| **Kardarsha’s Curds & Curios — Arena Pop-Up** | Everyday wheels, battle bites, enchanted wedges, cursed clearance cheese, and samples sold by a cat who believes victory must be lined with dairy. Lactose-tolerance potions available for the brave but biologically unprepared. |
+| **[Kardarsha’s Curds & Curios — Arena Pop-Up](https://blakewrege.github.io/Suvaria-Wiki/kardarshas-curds-and-curios/)** | Everyday wheels, battle bites, enchanted wedges, cursed clearance cheese, and samples sold by a cat who believes victory must be lined with dairy. Lactose-tolerance potions available for the brave but biologically unprepared. |
 | **Rainy Day Armskirk for Miserable Tourists** | Covered markets, tea houses, museums, bathhouses, indoor food stalls, and warm places to complain about the weather. |
 
 ## See the Respectable City
@@ -45,6 +46,7 @@
 | Brochure | What It Promises |
 |---|---|
 | **Grand Promenade Highlights** | A polished walking route through Armskirk’s finest hotels, hospitals, theaters, monuments, salons, and civic plazas. |
+| **Le Grand Loo-vre — A Brush With Culture** | Visit the glass pyramid, admire the Mona Lizard, and contemplate the Venus de Missing-Arms. Masterpieces from every corner of the world; several corners would like them back. Please do not touch the art. If the art touches you, consult a docent. |
 | **The Lion & Crown Historic Hotel Tour** | Famous guests, private balconies, chandelier-lit halls, and old portraits that may judge you. |
 | **Old Armskirk in Two Hours or Less** | Alleys, monuments, old bridges, civic landmarks, and “authentic” history at a pace achievable only if being chased. |
 | **Museum of Heroic Misunderstandings** | Wax figures, battle dioramas, inaccurate plaques, and a gift shop selling tiny swords to children. |
@@ -59,7 +61,7 @@
 |---|---|
 | **Moonlit Canal Gondolas** | Private rides through lantern-lit waterways with music, wine, and dramatic sighing available for an additional fee. |
 | **Wetwood's Brokeback Outfitters — Get High Together!** | Clint Wetwood guides mountain excursions for bachelors, confirmed bachelors, and men who become confirmed somewhere above the tree line. Includes sturdy horses, matching chaps, sunset ram-watching, secluded cabins, the famous **One Bedroll Discount**, and family cave packages at Putty Nutty Caverns. Bareback is a personal decision; the insurance company requires saddles. |
-| **The Pink Pony Inn — Where the Fur Flies** | Madam Maeve Mane welcomes every well-behaved identity, while Butch Glassidy serves bardcore cocktails with professionally maintained plausible deniability. Add bar snacks, suspiciously modern lute remixes, dramatic performers, and enough private booths for everyone to mind their own business. No biting without consent. |
+| **[The Pink Pony Inn — Where the Fur Flies](https://blakewrege.github.io/Suvaria-Wiki/pink-pony-inn/)** | Madam Maeve Mane welcomes every well-behaved identity, while Butch Glassidy serves bardcore cocktails with professionally maintained plausible deniability. Add bar snacks, suspiciously modern lute remixes, dramatic performers, and enough private booths for everyone to mind their own business. No biting without consent. |
 | **The Gilded Ring Casino & Social Club** | Cards, dice, fine drinks, lavish rooms, and the reliable opportunity to discover which of your instincts is most expensive. Membership has privileges; losing is open to everyone. |
 | **The Velvet Cage — Tonight on Stage** | Cabaret, acrobatics, music, elaborate stage shows, and exclusive seating for patrons who prefer their entertainment lavish and their cloakroom questions minimal. |
 | **Lovers’ Lookout Picnic Basket Deal** | Bread, fruit, cheese, two cups, and one bottle of **Regretful Red** for a romantic outing above the city. Ravens not included but unavoidable. |
