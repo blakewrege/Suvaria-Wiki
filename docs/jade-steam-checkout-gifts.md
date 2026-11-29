@@ -2,6 +2,14 @@
 
 *Session 078 · End-of-shift reward selection*
 
+## Previously at Jade Steam
+
+A visit to Jade Steam turned into a haunted night shift: supernatural guests, questionable working conditions, and management discovering that adventurers are considerably harder to get rid of than ordinary staff.
+
+The party survived the bathhouse’s troubles and reached checkout. Along the way, Amerilis’s royal heritage was recognized. Royal blood, it turns out, does not excuse you from returning your uniform.
+
+Now comes the truly unnatural part: getting paid. The six chosen gifts are recorded below; Madam Yu-Banya’s gratitude remains subject to appeal.
+
 ![Yu-Banya reluctantly presents all ten enchanted checkout gifts on a lanternlit bathhouse counter.](https://i.imgur.com/1juWZQn.png)
 
 > “Your service has been recognized. Management is exploring its legal options.” — Madam Yu-Banya
