@@ -10,15 +10,25 @@ The rebellion became the **War of Broken Chains**. Mian Lung sent the Jade Lante
 
 Slavery was wrong. The rebels were right. The vampires were somehow worse than their paperwork.
 
+## Mycoterra Today
+
+The **Sporeign Dominion of Mycoterra** is an independent neighbor of Leonia, not a Leonian province. Damp lowlands and cavern-fed valleys support towering mushroom fields, softly glowing groves, and villages built into enormous fungal growths.
+
+Its caravans export preserved foods, medicinal extracts, and the mushroom soup now popular in the Free Cities. The Dominion’s cheerful mushroom-headed **Capling** mascot appears at public celebrations. The soup has crossed more borders than most of its diplomats.
+
+Reconstruction rebuilt roads, farms, courts and civic government. Postwar articles abolished slavery, established citizenship and protected voting rights. Formerly enslaved Mycoterrans became legislators, landholders and officers—and, because freedom includes questionable career choices, zoning commissioners.
+
+The country’s current Trials team is the **Redcap Resolutes**, led by popular reformer **Marshal Marioni**. Its foreign patron, **Princess Persica of Rosaprima**, attends as a diplomatic guest; she is not a Mycoterran citizen.
+
 ## Why Everybody Is Arguing Now
 
 Mycoterra rebuilt for twenty years, then petitioned to become a Leonian province five years ago. Ringleader Lincohn vetoed admission after auditors found suspiciously uniform support and communities inspectors were forbidden to interview alone.
 
 The later **Open Ring Accord** allows Mycoterra to sponsor Marshal Marioni's guest team in the Trials without granting provincial status. Supporters call it a fair path toward membership. Critics call it an unlocked window wearing a front-door hat.
 
-For more history and the current government, see [the Republic of Leonia](https://blakewrege.github.io/Suvaria-Wiki/republic-of-leonia/#the-war-of-broken-chains).
+For the wider history and Leonian government, see [the Republic of Leonia](https://blakewrege.github.io/Suvaria-Wiki/republic-of-leonia/#the-war-of-broken-chains).
 
-[Download the printable history sheet](https://blakewrege.github.io/Suvaria-Wiki/assets/handouts/mycoterra-history.pdf).
+[Download the printable history and current-affairs sheet](https://blakewrege.github.io/Suvaria-Wiki/assets/handouts/mycoterra-history.pdf).
 
 ## At Moon Gate — The Last Lantern at Eclipse Ford
 
